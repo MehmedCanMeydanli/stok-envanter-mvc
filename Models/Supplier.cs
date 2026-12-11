@@ -1,9 +1,10 @@
 using System.ComponentModel;
 using System.ComponentModel.DataAnnotations;
-namespace stok_envanter_mvc.Models
+namespace stok_envanter_yonetim_mvc.Models
 {
     public class Supplier
     {
+        [Key]
         public int TedarikciId {get;set;}
 
         [Required(ErrorMessage = "Firma Adı zorunludur")]

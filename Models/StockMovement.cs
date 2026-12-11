@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace stok_envanter_mvc.Models
+namespace stok_envanter_yonetim_mvc.Models
 {
     public enum MovementType
     {
@@ -13,7 +13,9 @@ namespace stok_envanter_mvc.Models
 
     public class StockMovement
     {
-        public int Id { get; set; }
+        [Key]
+
+        public int StockMovementId { get; set; }
 
         [Required(ErrorMessage = "Ürün seçimi zorunludur.")]
         [Display(Name = "Ürün")]

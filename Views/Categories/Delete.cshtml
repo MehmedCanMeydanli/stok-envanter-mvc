@@ -1,0 +1,16 @@
+@model stok_envanter_yonetim_mvc.Models.Category
+
+@{
+    ViewData["Title"] = "Kategori Sil";
+}
+
+<h2>Kategoriyi Sil</h2>
+<div class="alert alert-danger">
+    <strong>@Model.Name</strong> kategorisini silmek istediğinize emin misiniz?
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="CategoryId" />
+    <button type="submit" class="btn btn-danger">Evet, Sil</button>
+    <a asp-action="Index" class="btn btn-secondary">Vazgeç</a>
+</form>

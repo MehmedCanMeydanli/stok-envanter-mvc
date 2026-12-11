@@ -1,10 +1,11 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace stok_envanter_mvc.Models
+namespace stok_envanter_yonetim_mvc.Models
 {
     public class Product
     {
+        [Key]
         public int UrunId {get;set;}
 
         [Required(ErrorMessage = "Ürün Adı zorunludur")]

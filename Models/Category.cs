@@ -1,9 +1,11 @@
 using System.ComponentModel.DataAnnotations;
-namespace stok_envanter_mvc.Models
+namespace stok_envanter_yonetim_mvc.Models
 {
     public class Category
     {
-        public int Id {get; set;}
+        [Key]
+
+        public int CategoryId {get; set;}
 
         [Required(ErrorMessage = "Kategori adı zorunludur.")]
         [StringLength(100)]
@@ -12,7 +14,7 @@ namespace stok_envanter_mvc.Models
 
         [StringLength(300)]
         [Display(Name = "Açıklama")]
-        public string Aciklama {get;set;}
+        public string ?Aciklama {get;set;}
         public ICollection<Product> Products {get; set;} = new List<Product>();    
         
     }
