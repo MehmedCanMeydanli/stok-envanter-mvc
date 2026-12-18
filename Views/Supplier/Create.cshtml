@@ -1,0 +1,41 @@
+@model stok_envanter_yonetim_mvc.Models.Supplier
+
+@{
+    ViewData["Title"] = "Yeni Tedarikçi";
+}
+
+<h2>Yeni Tedarikçi Ekle</h2>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+            <div class="mb-3">
+                <label asp-for="FirmAdi" class="form-label"></label>
+                <input asp-for="FirmAdi" class="form-control" />
+                <span asp-validation-for="FirmAdi" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="ConctactName" class="form-label"></label>
+                <input asp-for="ConctactName" class="form-control" />
+                <span asp-validation-for="ConctactName" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="TelefonNo" class="form-label"></label>
+                <input asp-for="TelefonNo" class="form-control" />
+                <span asp-validation-for="TelefonNo" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label"></label>
+                <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-success">Kaydet</button>
+            <a asp-action="Index" class="btn btn-secondary">İptal</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
