@@ -8,11 +8,11 @@ using stok_envanter_yonetim_mvc.Models;
 
 namespace stok_envanter_yonetim_mvc.Controllers
 {
-    public class SupplierController : Controller
+    public class SuppliersController : Controller
     {
         private readonly AppDbContext _context;
 
-        public SupplierController (AppDbContext context)
+        public SuppliersController (AppDbContext context)
         {
             _context = context;
         }
